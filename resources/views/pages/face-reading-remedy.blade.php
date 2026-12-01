@@ -1,0 +1,48 @@
+@include('include.head')
+@include('include.header')
+    
+
+<section class="selection-room">
+  <div class="container">
+    <div class="row flex-box">
+      
+      <div class="col-md-3">
+        <div class="connect-btn">
+          <a href="">
+          <span><img src="images/livechat-icon.png" alt=""></span>
+          <h4>Live Session</h4>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="ctgry-sec">
+          <a href="cart.php">
+          <span>  <img src="images/banner-icon2.png" alt=""></span>
+          <h3 class="grd-title">Face Reading Remedy</h3>
+        </a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="connect-btn">
+          <a href="">
+          <span><img src="images/videocall-icon.png" alt=""></span>
+          <h4>Video Call</h4>
+        </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+@include('include.links')
+
+<script>
+  // Initialize AOS
+  AOS.init({
+    duration: 2000, // Optional global override
+    once: true, // Animates only once on scroll
+  });
+</script>

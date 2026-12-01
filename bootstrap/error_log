@@ -1,0 +1,12 @@
+[15-Apr-2026 05:41:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/taxmguwn/vedicremedy.net/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/taxmguwn/vedicremedy.net/bootstrap/app.php on line 14
+[19-May-2026 08:29:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/taxmguwn/vedicremedy.net/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/taxmguwn/vedicremedy.net/bootstrap/app.php on line 14
+[19-May-2026 08:29:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/taxmguwn/vedicremedy.net/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/taxmguwn/vedicremedy.net/bootstrap/app.php on line 14

@@ -1,0 +1,25 @@
+[09-Feb-2026 22:42:16 UTC] PHP Warning:  require(/home/taxmguwn/vedicremedy.net/vendor/autoload.php): Failed to open stream: No such file or directory in /home/taxmguwn/vedicremedy.net/index.php on line 34
+[09-Feb-2026 22:42:16 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/taxmguwn/vedicremedy.net/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/taxmguwn/vedicremedy.net/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/taxmguwn/vedicremedy.net/index.php on line 34
+[09-Feb-2026 22:42:17 UTC] PHP Warning:  require(/home/taxmguwn/vedicremedy.net/vendor/autoload.php): Failed to open stream: No such file or directory in /home/taxmguwn/vedicremedy.net/index.php on line 34
+[09-Feb-2026 22:42:17 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/taxmguwn/vedicremedy.net/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/taxmguwn/vedicremedy.net/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/taxmguwn/vedicremedy.net/index.php on line 34
+[09-Feb-2026 22:56:51 UTC] PHP Warning:  require(/home/taxmguwn/vedicremedy.net/vendor/autoload.php): Failed to open stream: No such file or directory in /home/taxmguwn/vedicremedy.net/index.php on line 34
+[09-Feb-2026 22:56:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/taxmguwn/vedicremedy.net/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/taxmguwn/vedicremedy.net/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/taxmguwn/vedicremedy.net/index.php on line 34
+[09-Feb-2026 23:04:29 UTC] PHP Warning:  require(/home/taxmguwn/vedicremedy.net/vendor/autoload.php): Failed to open stream: No such file or directory in /home/taxmguwn/vedicremedy.net/index.php on line 34
+[09-Feb-2026 23:04:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/taxmguwn/vedicremedy.net/vendor/autoload.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/taxmguwn/vedicremedy.net/index.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/taxmguwn/vedicremedy.net/index.php on line 34
+[26-Mar-2026 05:36:02 UTC] PHP Warning:  unlink(/home/taxmguwn/vedicremedy.net/storage/logs/laravel-2026-03-06.log): No such file or directory in /home/taxmguwn/vedicremedy.net/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 172
+[26-Mar-2026 05:36:02 UTC] PHP Warning:  unlink(/home/taxmguwn/vedicremedy.net/storage/logs/laravel-2026-03-06.log): No such file or directory in /home/taxmguwn/vedicremedy.net/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 172
+[27-Mar-2026 01:19:59 UTC] PHP Warning:  unlink(/home/taxmguwn/vedicremedy.net/storage/logs/laravel-2026-03-09.log): No such file or directory in /home/taxmguwn/vedicremedy.net/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 172
+[06-May-2026 00:22:09 UTC] PHP Warning:  unlink(/home/taxmguwn/vedicremedy.net/storage/logs/laravel-2026-04-21.log): No such file or directory in /home/taxmguwn/vedicremedy.net/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 172
+[02-Oct-2026 03:09:41 UTC] PHP Warning:  unlink(/home/taxmguwn/vedicremedy.net/storage/logs/laravel-2026-09-17.log): No such file or directory in /home/taxmguwn/vedicremedy.net/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 172
